@@ -1,0 +1,16 @@
+Most common price range: 1
+Average rating by price range:
+Price range
+1    1.999887
+2    2.941054
+3    3.683381
+4    3.817918
+
+Color representing highest average rating by price range:
+Price range
+1    Orange
+2    Orange
+3    Yellow
+4    Yellow
+
+Price range with highest avg rating: 4 (color: Yellow)

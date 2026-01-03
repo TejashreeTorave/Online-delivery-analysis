@@ -1,0 +1,25 @@
+Rows: 9551
+Columns: 21
+
+Data types:
+Restaurant ID: int64
+Restaurant Name: object
+Country Code: int64
+City: object
+Address: object
+Locality: object
+Locality Verbose: object
+Longitude: float64
+Latitude: float64
+Cuisines: object
+Average Cost for two: int64
+Currency: object
+Has Table booking: object
+Has Online delivery: object
+Is delivering now: object
+Switch to order menu: object
+Price range: int64
+Aggregate rating: float64
+Rating color: object
+Rating text: object
+Votes: int64

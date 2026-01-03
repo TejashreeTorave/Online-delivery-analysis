@@ -1,0 +1,13 @@
+Total restaurants: 9551
+Has table booking: 1158 (12.12%)
+Has online delivery: 2451 (25.66%)
+
+Average Aggregate rating by table booking (0=no,1=yes):
+has_table_booking
+no     2.559359
+yes    3.441969
+
+Average Aggregate rating by online delivery (0=no,1=yes):
+has_online_delivery
+no     2.465296
+yes    3.248837
